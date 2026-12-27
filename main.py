@@ -3,7 +3,7 @@
 
 from pathlib import Path
 
-LINE = "Sorry, I read this at 8:03, nodded like we were on a call, and walked off fully believing I'd answered you."
+LINE = "Sorry — I read this at 8:03, nodded at my phone like we were on a call, then walked off fully believing I'd answered you."
 
 
 def main() -> None:
